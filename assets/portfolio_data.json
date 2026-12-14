@@ -1,5 +1,17 @@
 [
   {
+    "id": "porto-ffd86ee3-500f-435b-9a65-4f408f414eca",
+    "title": "Cipete 06",
+    "category": "album-cipete",
+    "desc": "",
+    "badge": "Cipete",
+    "location": "Jakarta Selatan",
+    "img": "assets/porto/porto-ffd86ee3-500f-435b-9a65-4f408f414eca.webp",
+    "original": "assets/originals/porto-ffd86ee3-500f-435b-9a65-4f408f414eca.jpg",
+    "aspect": "1086:1448",
+    "uploadedAt": "2026-12-14T10:12:51.009Z"
+  },
+  {
     "id": "porto-50a8d120-82ee-4e55-aaea-b2bd8a675a0b",
     "title": "Cipete 05",
     "category": "album-cipete",
